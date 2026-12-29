@@ -141,7 +141,7 @@ I'm always interested in technology, development, collaboration and new ideas.
 
 ### 💙 Thanks for visiting my profile!
 
-<img src="assets/profile-animation.gif" width="350" alt="Mohamed Rahim animated developer artwork"/>
+<img src="profile-animation.gif" width="350"/>
 
 **© Mohamed Rahim | Built with passion and code.**
 
