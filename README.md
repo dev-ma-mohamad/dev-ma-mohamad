@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.png" width="100%" alt="Mohamed Rahim Developer Banner"/>
+<img src="profile-banner.png" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Web+Developer+%F0%9F%92%BB;React+%26+JavaScript+Developer;Building+Modern+Web+Experiences;Discord+Server+Administrator;Always+Learning+Something+New!" alt="Typing SVG"/>
 
